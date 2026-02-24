@@ -42,7 +42,7 @@ It allows you to create, view, update, and delete tasks directly from the termin
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/rust-todo-cli.git
+git clone https://github.com/neontoshi/rust-todo-cli.git
 cd rust-todo-cli
 ```
 
